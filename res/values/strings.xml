@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">lputouch2</string>
+    <string name="fee_statement">fee_statement</string>
+    <string name="attendance">attendance</string>
+    <string name="cse224">cse224</string>
+    <string name="pea306">pea306</string>
+    <string name="_01_02_pm">_01_02_pm</string>
+    <string name="add_more_tiles">add_more_tiles</string>
+    <string name="add_button">add_button</string>
+    <string name="_8">_8</string>
+    <string name="announce">announce</string>
+    <string name="menu_grids">menu_grids</string>
+    <string name="_02_03_pm">02_03_pm</string>
+    <string name="_36_902a">36 902a</string>
+    <string name="_37_909">37_909</string>
+    <string name="today_s_timetable">time table</string>
+    <string name="_13">13</string>
+    <string name="_0">0</string>
+    <string name="_98">98</string>
+    <string name="assignment">assignment</string>
+    <string name="_9">9</string>
+    <string name="results">results</string>
+    <string name="_7_85">7.85</string>
+    <string name="menu_icon">menu</string>
+    <string name="password">password</string>
+</resources>
